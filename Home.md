@@ -5,10 +5,9 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 **Pre-requisite**
 
 [PHP 7.1](https://windows.php.net/downloads/releases/archives/)
-
+[Composer](https://getcomposer.org/)
 [Psalm Installation](https://psalm.dev/docs/running_psalm/installation/)
 
-[Composer](https://getcomposer.org/)
 
 
 composer require --dev vimeo/psalm

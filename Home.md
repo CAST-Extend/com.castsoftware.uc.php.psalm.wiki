@@ -8,5 +8,7 @@ Composer
 Psalm
 
 composer require --dev vimeo/psalm
+
 vendor\bin\psalm --init
+
 vendor\bin\psalm --report="cast_psalm_output.json"

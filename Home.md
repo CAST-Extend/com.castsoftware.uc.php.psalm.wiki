@@ -4,9 +4,13 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 
 **Pre-requisite **
 PHP 7.1
+
 Composer
+
 Psalm
 
 composer require --dev vimeo/psalm
+
 vendor\bin\psalm --init
+
 vendor\bin\psalm --report="cast_psalm_output.json"

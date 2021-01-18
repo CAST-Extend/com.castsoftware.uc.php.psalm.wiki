@@ -1,3 +1,12 @@
 Welcome to the com.castsoftware.uc.php.psalm wiki!
 
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license
+
+**Pre-requisite **
+PHP 7.1
+Composer
+Psalm
+
+composer require --dev vimeo/psalm
+vendor\bin\psalm --init
+vendor\bin\psalm --report="cast_psalm_output.json"

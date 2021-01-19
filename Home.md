@@ -20,7 +20,7 @@ On analysis machine PHP >= 7.1, Composer and Psalm to be installed. Instruction 
 
 
 Once installation is completed, in command prompt execute the below commands on where you have the source code.
-For example you have the source code in C:\Source\Thangadurai\**Php_Source**> then, your command will be
+For example you have the source code in C:\Source\Thangadurai\ **Php_Source**> then, your command will be
 
 C:\Source\Thangadurai\ **Php_Source**> composer require --dev vimeo/psalm
 

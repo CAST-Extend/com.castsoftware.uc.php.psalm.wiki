@@ -6,6 +6,9 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 # Introduction
 CAST Integration Psalm Quality rules is an extension which leverage Psalm capability into CAST Dashboard.
 
+In what situation should you install this extension?
+This extension can be used when PHP application need Psalm rules which are listed to be scanned with below mentioned pre-requisite.
+
 # Pre-requisite
 
 [PHP 7.1](https://windows.php.net/downloads/releases/archives/)

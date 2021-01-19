@@ -7,6 +7,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [AIP Console compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#aip-console-compatibility)
 * [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#supported-dbms-servers)
 * [Download, installation and configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#download-installation-and-configuration-instructions)
+* Operation instructions
 * [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#what-results-can-you-expect)
 * [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#known-issues)
 * [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#release-notes)

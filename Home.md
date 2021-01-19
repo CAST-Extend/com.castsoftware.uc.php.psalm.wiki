@@ -29,3 +29,9 @@ C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --init
 C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --report="cast_psalm_output.json"
 
 The last command will generate "cast_psalm_output.json" file. This is the key file for the this extension.
+
+
+https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/issues/new
+
+
+

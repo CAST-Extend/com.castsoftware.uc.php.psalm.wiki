@@ -30,8 +30,13 @@ C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --report="cast_psalm_out
 
 The last command will generate "cast_psalm_output.json" file. This is the key file for the this extension.
 
-
+# What results can you expect?
 ![image](https://user-images.githubusercontent.com/17064023/105037811-906a4a80-5a84-11eb-9b9e-6d2b06f8b175.png)
 
+# Known issues
+None
 
+# Release Notes
+**Versions**
+0.0.1 - Initial version
 

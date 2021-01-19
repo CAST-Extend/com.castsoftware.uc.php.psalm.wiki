@@ -10,7 +10,7 @@ In what situation should you install this extension?
 This extension can be used when PHP application need Psalm rules which are listed to be scanned with below mentioned pre-requisite.
 
 # Pre-requisite
-
+On analysis machine PHP >= 7.1, Composer and Psalm to be installed. Instruction followed for each.
 [PHP 7.1](https://windows.php.net/downloads/releases/archives/)
 
 [Composer](https://getcomposer.org/)
@@ -18,9 +18,11 @@ This extension can be used when PHP application need Psalm rules which are liste
 [Psalm Installation](https://psalm.dev/docs/running_psalm/installation/)
 
 
+Once installation is completed, in command prompt execute the below commands on where you have the source code.
+For example you have the source code in C:\Source\Thangadurai\**Php_Source**> then, your command will be
 
-composer require --dev vimeo/psalm
+C:\Source\Thangadurai\**Php_Source**> composer require --dev vimeo/psalm
 
-vendor\bin\psalm --init
+C:\Source\Thangadurai\**Php_Source**> vendor\bin\psalm --init
 
-vendor\bin\psalm --report="cast_psalm_output.json"
+C:\Source\Thangadurai\**Php_Source**> vendor\bin\psalm --report="cast_psalm_output.json"

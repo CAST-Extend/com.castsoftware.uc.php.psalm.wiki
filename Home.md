@@ -2,14 +2,14 @@ Welcome to the com.castsoftware.uc.php.psalm wiki!
 
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License. Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license
 
-* Introduction
-* Pre-requisite
-* AIP Console compatibility
-* Supported DBMS servers
-* Download, installation and configuration instructions
-* What results can you expect?
-* Known issues
-* Release Notes
+* [Introduction](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#introduction)
+* [Pre-requisite](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#pre-requisite)
+* [AIP Console compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#aip-console-compatibility)
+* [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#supported-dbms-servers)
+* [Download, installation and configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#download-installation-and-configuration-instructions)
+* [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#what-results-can-you-expect)
+* [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#known-issues)
+* [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#release-notes)
 
 # Introduction
 CAST Integration Psalm Quality rules is an extension which leverage Psalm capability into CAST Dashboard.

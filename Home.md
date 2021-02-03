@@ -60,6 +60,9 @@ Create Analysis unit. As per operation instructions.
 
 # Operation instructions
 
+Create Analysis Unit through AIP Console
+
+![image](https://user-images.githubusercontent.com/17064023/106764916-47a6ba00-665e-11eb-8db4-2643b47dd2a9.png)
 
 
 Create Analysis Unit with CAST-MS

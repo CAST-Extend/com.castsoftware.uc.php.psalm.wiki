@@ -21,10 +21,11 @@ This extension can be used when PHP application need Psalm rules which are liste
 # Pre-requisite
 On analysis machine PHP >= 7.1, Composer and Psalm to be installed. Instruction followed for each.
 
-[PHP 7.1](https://windows.php.net/downloads/releases/archives/)
+[PHP 7.1](https://windows.php.net/downloads/releases/archives/) OR 
+[Direct PHP >= 7.1 above Download link](https://windows.php.net/downloads/releases/archives/php-7.4.11-nts-Win32-vc15-x64.zip)
 In System environment variables -> Add the PHP path
 
-[Composer](https://getcomposer.org/)
+[Download & Install Composer](https://getcomposer.org/)
 
 [Psalm Installation](https://psalm.dev/docs/running_psalm/installation/)
 
@@ -32,10 +33,11 @@ In System environment variables -> Add the PHP path
 Once installation is completed, in command prompt execute the below commands on where you have the source code.
 For example you have the source code in C:\Source\Thangadurai\ **Php_Source**> then, your command will be
 
+Below 2 commands are one time activity
 C:\Source\Thangadurai\ **Php_Source**> composer require --dev vimeo/psalm
-
 C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --init
 
+Below command to create "cast_psalm_output.json" file for CAST, it is very much needed.
 C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --report="cast_psalm_output.json"
 
 The last command will generate "**cast_psalm_output.json**" file. This is the key file for our CAST extension.

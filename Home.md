@@ -7,7 +7,7 @@ Warning: The Extension described in this document is delivered as-is. This Exten
 * [AIP Console compatibility](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#aip-console-compatibility)
 * [Supported DBMS servers](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#supported-dbms-servers)
 * [Download, installation and configuration instructions](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#download-installation-and-configuration-instructions)
-* Operation instructions
+* [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#operation-instructions)
 * [What results can you expect?](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#what-results-can-you-expect)
 * [Known issues](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#known-issues)
 * [Release Notes](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki#release-notes)
@@ -58,7 +58,7 @@ This extension is compatible with the following DBMS servers (hosting the triple
 Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. 
 Create Analysis unit. As per operation instructions.
 
-# [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki/Home/_edit#operation-instruction)
+# Operation instructions
 
 # What results can you expect?
 ![image](https://user-images.githubusercontent.com/17064023/105037811-906a4a80-5a84-11eb-9b9e-6d2b06f8b175.png)

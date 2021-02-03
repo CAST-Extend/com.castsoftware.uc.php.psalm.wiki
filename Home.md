@@ -22,6 +22,7 @@ This extension can be used when PHP application need Psalm rules which are liste
 On analysis machine PHP >= 7.1, Composer and Psalm to be installed. Instruction followed for each.
 
 [PHP 7.1](https://windows.php.net/downloads/releases/archives/)
+In System environment variables -> Add the PHP path
 
 [Composer](https://getcomposer.org/)
 

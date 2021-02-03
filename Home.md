@@ -58,6 +58,7 @@ This extension is compatible with the following DBMS servers (hosting the triple
 Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. 
 Create Analysis unit. As per operation instructions.
 
+# [Operation instructions](https://github.com/CAST-Extend/com.castsoftware.uc.php.psalm/wiki/Home/_edit#operation-instruction)
 
 # What results can you expect?
 ![image](https://user-images.githubusercontent.com/17064023/105037811-906a4a80-5a84-11eb-9b9e-6d2b06f8b175.png)

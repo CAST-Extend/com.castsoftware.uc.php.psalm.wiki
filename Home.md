@@ -34,11 +34,11 @@ Once installation is completed, in command prompt execute the below commands on 
 For example you have the source code in C:\Source\Thangadurai\ **Php_Source**> then, your command will be
 
 Below 2 commands are one time activity
-C:\Source\Thangadurai\ **Php_Source**> composer require --dev vimeo/psalm
-C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --init
+* C:\Source\Thangadurai\ **Php_Source**> composer require --dev vimeo/psalm
+* C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --init
 
 Below command to create "cast_psalm_output.json" file for CAST, it is very much needed.
-C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --report="cast_psalm_output.json"
+* C:\Source\Thangadurai\ **Php_Source**> vendor\bin\psalm --report="cast_psalm_output.json"
 
 The last command will generate "**cast_psalm_output.json**" file. This is the key file for our CAST extension.
 
